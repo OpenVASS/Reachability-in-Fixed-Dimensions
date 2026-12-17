@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "This citation covers only the AI-generated first draft of the paper and the Lean code. Please cite human interpretations separately."
+title: Reachability in 2k-Dimensional Vector Addition Systems with States
+authors:
+  - name: OpenVASS
+url: https://github.com/OpenVASS/Reachability-in-Fixed-Dimensions
+license: CC-BY-4.0
+preferred-citation:
+  type: website
+  title: Reachability in 2k-Dimensional Vector Addition Systems with States
+  authors:
+    - name: OpenVASS
+  year: 2026
+  notes: AI-generated first draft and Lean code
+  publisher:
+    name: GitHub
+  url: https://github.com/OpenVASS/Reachability-in-Fixed-Dimensions
