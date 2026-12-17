@@ -4,6 +4,8 @@
 
 **[Read the paper (PDF)](paper/reachability-in-even-dimension.pdf)**
 
+The paper refers to **Cloud-VASS**, the private repository that preceded this project. The [Lean sources](lean/) here match the revision cited in §38.
+
 How does the number of counters affect the complexity of reachability? A vector addition system with states (VASS) has a finite control graph and $`d`$ counters. Each transition adds an integer vector to the counters, which must stay nonnegative. Starting from a given configuration, can the system reach a specified control state with **exactly** the requested counter values?
 
 ## Main result

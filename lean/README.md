@@ -1,6 +1,8 @@
 # Lean proofs of even-dimensional VASS reachability
 
-The Lean sources and build files come from Cloud-VASS revision `71261dda4b6b439b5c81d03a8e9a555efe1dba7d`, the revision identified in §38 of the paper. The project pins [Lean 4.28.0](lean-toolchain) and [Mathlib v4.28.0](lakefile.toml). The [Lake manifest](lake-manifest.json) records the exact dependency revisions.
+**Cloud-VASS** was the private repository that preceded this project. The Lean sources and build files in this directory match its commit `71261dda4b6b439b5c81d03a8e9a555efe1dba7d`, cited in §38 of the [paper](../paper/reachability-in-even-dimension.pdf). You can build and check the proofs without access to Cloud-VASS.
+
+The project pins [Lean 4.28.0](lean-toolchain) and [Mathlib v4.28.0](lakefile.toml). The [Lake manifest](lake-manifest.json) records the exact dependency revisions.
 
 ## Reading the proof
 
