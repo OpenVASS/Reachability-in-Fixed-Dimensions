@@ -4,7 +4,7 @@
 
 **[阅读论文（英文 PDF）](paper/reachability-in-even-dimension.pdf)**
 
-本项目的前身是私有仓库 **Cloud-VASS**。本仓库收录的 [Lean 源码](lean/) 与论文第 38 节引用的版本一致。
+本项目的前身是私有仓库 **Cloud-VASS**。本仓库收录的 [Lean 源码](lean/) 与论文第 38 节引用的版本一致。构建和验证步骤见 [Lean 中文说明](lean/README-zh.md)。
 
 计数器的数量如何影响可达性问题的复杂度？带状态的向量加法系统（VASS）由一个有限控制图和 $`d`$ 个计数器组成。每次转移都给计数器向量加上一个整数向量，且所有计数器的值必须始终非负。从给定的初始配置出发，系统能否到达指定的控制状态，并使**每个计数器的值都恰好等于目标值**？
 
@@ -22,9 +22,9 @@
 
 ## 如何参与
 
-- 欢迎在 [AI 后续成果目录](ai-results/) 分享初稿完成后由 AI 生成的新结果，例如更紧的上下界、更简洁的证明或反例。
-- [人类解读目录](human-interpretations/)主要用于非正式交流，欢迎分享讲解、示例和阅读笔记。
-- 如希望参与正式学术论文的撰写，请向[论文协作目录](collaborative-paper/)提交章节草稿或修改稿，明确表达合作意愿，并在[作者列表](collaborative-paper/AUTHORS.md)中填写个人信息。
+- 欢迎在 [AI 后续成果目录](ai-results/README-zh.md) 分享初稿完成后由 AI 生成的新结果，例如更紧的上下界、更简洁的证明或反例。
+- [人类解读目录](human-interpretations/README-zh.md)主要用于非正式交流，欢迎分享讲解、示例和阅读笔记。
+- 如希望参与正式学术论文的撰写，请向[论文协作目录](collaborative-paper/README-zh.md)提交章节草稿或修改稿，明确表达合作意愿，并在[作者列表](collaborative-paper/AUTHORS.md)中填写个人信息。
 
 ## AI 说明
 
