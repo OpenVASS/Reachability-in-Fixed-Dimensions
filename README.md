@@ -20,13 +20,17 @@ Here $`\mathbf{F}_k`$ denotes the complexity class at level $`k`$ of the fast-gr
 
 For odd dimensions $`d = 2k + 1 \ge 7`$, the general case still has a one-level gap. Reachability is $`\mathbf{F}_k`$-hard and belongs to $`\mathbf{F}_{k+1}`$ (§10.6).
 
+## How to contribute
+
+- Share [new AI-generated results](ai-results/), such as stronger bounds, shorter proofs or counterexamples.
+- Use [Human interpretations](human-interpretations/) for informal discussion, worked examples and reading notes.
+- To help write the [academic paper](collaborative-paper/), contribute draft sections or revisions there. Please state that you wish to collaborate and add your details to the [author list](collaborative-paper/AUTHORS.md).
+
 ## AI disclosure
 
 OpenAI’s ChatGPT generated the full text of the current paper and all the [Lean proof code](lean/). It also ran the formal verification in Lean 4. **No human has checked the paper, the code or the verification results.**
 
 The [contributors list](CONTRIBUTORS.md) credits the people who provided Codex agents for the initial paper and Lean proofs.
-
-We welcome new AI-generated results and human interpretations of the paper and proofs. Please add your own explanations, examples and reading notes to [Human interpretations](human-interpretations/).
 
 ## Citation
 
