@@ -30,7 +30,7 @@ OpenAI 的 ChatGPT 独立撰写了当前版本的论文，生成了全部 [Lean 
 
 ## 引用方式
 
-以下引用仅适用于 AI 生成的论文初稿和 Lean 代码，不涵盖人类解读。引用人类解读时，请按相应文档提供的信息单独引用。
+以下引用仅适用于 AI 生成的论文初稿和 Lean 代码，不涵盖人类解读。如需引用人类解读，请单独引用相应文档。
 
 > OpenVASS. (2026). *Reachability in 2k-Dimensional Vector Addition Systems with States* [AI-generated first draft and Lean code]. GitHub. <https://github.com/OpenVASS/Reachability-in-Fixed-Dimensions>
 

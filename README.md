@@ -30,7 +30,7 @@ We welcome new AI-generated results and human interpretations of the paper and p
 
 ## Citation
 
-The citation below covers only the AI-generated first draft of the paper and the Lean code. Please cite human interpretations separately using their own citation details.
+The citation below covers only the AI-generated first draft of the paper and the Lean code. Please cite human interpretations separately.
 
 > OpenVASS. (2026). *Reachability in 2k-Dimensional Vector Addition Systems with States* [AI-generated first draft and Lean code]. GitHub. <https://github.com/OpenVASS/Reachability-in-Fixed-Dimensions>
 
