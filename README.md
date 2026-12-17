@@ -4,19 +4,19 @@
 
 **[Read the paper (PDF)](paper/reachability-in-even-dimension.pdf)**
 
-How does the number of counters affect the complexity of reachability? A vector addition system with states (VASS) has a finite control graph and $d$ counters. Each transition adds an integer vector to the counters, which must stay nonnegative. Starting from a given configuration, can the system reach a specified control state with **exactly** the requested counter values?
+How does the number of counters affect the complexity of reachability? A vector addition system with states (VASS) has a finite control graph and $`d`$ counters. Each transition adds an integer vector to the counters, which must stay nonnegative. Starting from a given configuration, can the system reach a specified control state with **exactly** the requested counter values?
 
 ## Main result
 
-For every fixed even dimension $d = 2k \ge 6$, VASS reachability is **$\mathbf{F}_k$-complete** (Corollary 1.3). This holds both for general binary inputs and for unit updates between zero markings. In particular, reachability with six counters is TOWER-complete.
+For every fixed even dimension $`d = 2k \ge 6`$, VASS reachability is **$`\mathbf{F}_k`$-complete** (Corollary 1.3). This holds both for general binary inputs and for unit updates between zero markings. In particular, reachability with six counters is TOWER-complete.
 
-Here $\mathbf{F}_k$ denotes the complexity class at level $k$ of the fast-growing hierarchy and $F_k$ the corresponding function.
+Here $`\mathbf{F}_k`$ denotes the complexity class at level $`k`$ of the fast-growing hierarchy and $`F_k`$ the corresponding function.
 
-- **Lower bound (Theorem 1.1).** Reachability is $\mathbf{F}_k$-hard under $\mathcal{F}_{k-1}$ many-one reductions even when all counters start and end at zero and each step changes exactly one counter by $+1$ or $-1$.
-- **Upper bound (Theorem 1.2).** For binary inputs of length $s$ with arbitrary initial and target counter values, a deterministic algorithm decides reachability in at most $F_k(e(s))$ steps. The same bound applies to the shortest run to a reachable target. A single elementary function $e$ works for all $k \ge 3$.
+- **Lower bound (Theorem 1.1).** Reachability is $`\mathbf{F}_k`$-hard under $`\mathcal{F}_{k-1}`$ many-one reductions even when all counters start and end at zero and each step changes exactly one counter by $`+1`$ or $`-1`$.
+- **Upper bound (Theorem 1.2).** For binary inputs of length $`s`$ with arbitrary initial and target counter values, a deterministic algorithm decides reachability in at most $`F_k(e(s))`$ steps. The same bound applies to the shortest run to a reachable target. A single elementary function $`e`$ works for all $`k \ge 3`$.
 - **Formal verification (§38).** Both bounds have been verified in Lean 4 for the same binary language. The proofs cover the running times of the reduction and the decision procedure. The main completeness theorem is `VASS.Ordinary.even_complete`.
 
-For odd dimensions $d = 2k + 1 \ge 7$, the general case still has a one-level gap. Reachability is $\mathbf{F}_k$-hard and belongs to $\mathbf{F}_{k+1}$ (§10.6).
+For odd dimensions $`d = 2k + 1 \ge 7`$, the general case still has a one-level gap. Reachability is $`\mathbf{F}_k`$-hard and belongs to $`\mathbf{F}_{k+1}`$ (§10.6).
 
 ## AI disclosure
 
