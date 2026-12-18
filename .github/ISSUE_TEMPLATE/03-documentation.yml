@@ -1,0 +1,28 @@
+name: Documentation
+description: Suggest a correction to wording, notation, links, or instructions in the paper or repository.
+title: "[Docs] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a possible flaw in a proof, use the Mathematical Error form. For general academic discussion, visit [OpenVASS Discussions](https://github.com/orgs/OpenVASS/discussions).
+  - type: input
+    id: location
+    attributes:
+      label: Document and location
+      description: Give the file path and section, or the PDF page and line numbers. A direct link also works.
+      placeholder: "lean/README.md, Building and checking"
+    validations:
+      required: true
+  - type: textarea
+    id: original
+    attributes:
+      label: Current text or problem
+      description: Quote the original text, identify the broken link, or describe what is missing.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested change
+      description: Suggest replacement text, a corrected link, or a clarification that would help readers.

@@ -1,0 +1,47 @@
+name: Lean Issue
+description: Report a build failure, a verification problem, or a mismatch between the Lean code and the paper.
+title: "[Lean] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        See the [Lean build instructions](https://github.com/OpenVASS/Reachability-in-Fixed-Dimensions/blob/main/lean/README.md#building-and-checking). For general questions about Lean or the proofs, visit [OpenVASS Discussions](https://github.com/orgs/OpenVASS/discussions).
+  - type: input
+    id: location
+    attributes:
+      label: Lean file or module
+      description: Give the file path or module name. For a project-wide build failure, enter the failing build target.
+      placeholder: "lean/Proofs/Upper/EvenMachine/Theorem.lean"
+    validations:
+      required: true
+  - type: input
+    id: declaration
+    attributes:
+      label: Theorem or definition
+      description: Give the fully qualified name if a particular declaration is affected.
+      placeholder: "VASS.Ordinary.even_complete"
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the repository commit, operating system, and output of `lean --version` from the `lean/` directory, if available.
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include the working directory and exact commands or a minimal Lean example. For a mismatch, identify the corresponding statement in the paper.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results
+      description: What did you expect, and what did you observe?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Relevant error output
+      description: Paste the first relevant error and any context needed to interpret it. Remove private information.
+      render: text

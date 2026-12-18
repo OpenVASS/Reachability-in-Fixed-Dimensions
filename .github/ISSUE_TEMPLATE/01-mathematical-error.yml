@@ -1,0 +1,33 @@
+name: Mathematical Error
+description: Report a possible error in a statement, proof, or complexity bound.
+title: "[Math] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to flag a specific mathematical problem. For general research questions, visit [OpenVASS Discussions](https://github.com/orgs/OpenVASS/discussions).
+  - type: input
+    id: location
+    attributes:
+      label: Statement and location
+      description: Give the theorem, lemma, or section number and the PDF page or line range.
+      placeholder: "Theorem 1.2, page 2, lines 28–30"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What appears to be wrong?
+      description: Quote the claim or identify the proof step. Explain why it may fail under the stated assumptions.
+    validations:
+      required: true
+  - type: textarea
+    id: counterexample
+    attributes:
+      label: Counterexample or supporting calculation
+      description: If you have an example, explain how it satisfies the assumptions and contradicts the conclusion.
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+      description: If you see a way to repair the statement or proof, describe it here.

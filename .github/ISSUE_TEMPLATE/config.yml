@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: OpenVASS Discussions
+    url: https://github.com/orgs/OpenVASS/discussions
+    about: Ask general research questions, share ideas, or find collaborators.
